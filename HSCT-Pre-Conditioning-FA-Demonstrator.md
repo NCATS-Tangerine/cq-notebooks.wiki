@@ -1,4 +1,4 @@
-## Demonstrator 2: Toleration of HSCT Preconditioning Treatments in FA Patients
+## Toleration of HSCT Preconditioning Treatments in FA Patients
 
 Bone Marrow Failure (BMF) is a common condition associated with Fanconi Anemia (FA), that is treated with hematopoietic stem cell transplants (HSCT). Various chemotherapeutic agents can be used to ‘pre-condition' BMF patients prior to HSCT. It is well known that FA-patients with BMF tolerate certain conditioning agents well (e.g. fludarabine), and respond poorly to other agents that pose no problems for non-FA patients (e.g. cyclophosphamide and busulfan). And even within FA patient's, response to a given condition agent can vary widely.   
 
