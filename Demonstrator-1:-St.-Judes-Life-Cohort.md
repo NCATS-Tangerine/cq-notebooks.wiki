@@ -6,4 +6,4 @@ This demonstrator was developed by Blue and Orange teams to identify rare varian
 - **Task 3:** Mine and analyze patient data pertinent to FA to identify statistical correlations between rare variants and FA-related clinical phenotypes or outcomes.
 - **Task 4:** Leverage diverse biomedical knowledge about correlated variants to generate mechanistic hypotheses explaining the observed correlations, and suggest possible clinical interventions.
   
-Additional documentation can be found in the google doc [here](https://docs.google.com/spreadsheets/d/1yX-5sfrC3vrahf4_k7-5rl4Oqzm853ollIMmUo1PTc0/edit#gid=1185309083).
+Additional information can be found in the google doc [here](https://docs.google.com/document/d/1eeiG-V4pUx86s1er6BKBt1k-D3ObOYk6m6VNHw4y1O4/edit#), and the spreadsheet [here](https://docs.google.com/spreadsheets/d/1yX-5sfrC3vrahf4_k7-5rl4Oqzm853ollIMmUo1PTc0/edit#gid=1185309083).
