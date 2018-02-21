@@ -1,3 +1,5 @@
+_Archived topic given it is not of immediate focus_
+
 ### Representativeness and Generalizability of Discoveries in EHR Populations
 
 Approaches we develop with translator datasets may help to discover new risk factors for developing a condition, responding to a treatment, etc. Discoveries made in one population, however, may have limited success when applied to populations other than those that findings were made in. Thus, there is a need to quantify representativeness of data and generalizability of approaches so that we consider such limitations when applying clinically.
