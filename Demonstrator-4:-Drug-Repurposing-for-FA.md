@@ -14,7 +14,7 @@ The queries/evidence paths below describe the **types of information that might 
 3. Drug targets genes expressed in tissues affected by the disease (direct)
 4. Drug is known to scavenge aldehydes (direct)
 4. Drug shows structural similarity to known aldehyde scavengers (or potential scavengers like metformin that are believed to alleviate FA) (direct or reasoning/analysis)
-5. Drugs known to target proteins/enzymes that produce aldehydes (direct)
+5. Drugs known to target proteins/enzymes that have a positive effect on aldehyde production (direct)
 6. Drug targets proteins acting in aldehyde processing pathways or processes (i.e. inhibits genes/processes that produce them, or stimulates genes/processes that eliminate them) (direct or reasoning/analysis)
 7. Drug reduces expression of genes upregulated in FA (or increases expression of genes downregulated in FA)  (reasoning/analysis)
 8. Drugs used to treat diseases with phenotypic or pathophysiological similarity to FA (direct, then reasoning)
@@ -22,3 +22,4 @@ The queries/evidence paths below describe the **types of information that might 
 10. Drug causes effects (intended or side effects) predicted to alleviate/counteract symptoms/phenotypes of FA (direct then reasoning/analysis)
 11. Drugs that show similar biomarker profile signatures as metformin (e.g. in HTP cell-based drug  screens measuring expression, metabolomics, PTM signatures, etc) (reasoning/analysis)
 12. Drugs that show expression profiles similar to that is cells overexpressing aldehyde processing genes (e.g. Aldh2), or 'opposite' of those where such genes are knocked down.
+13. Drug targets genes that have functional similarity with genes involved in phenotypically similar diseases to FA.
