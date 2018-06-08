@@ -7,7 +7,7 @@ What drugs might be used/repurposed to treat FA?
 * Evidence in pre-clinical studies for efficacy of metformin in alleviate  FA symptoms in mice
 
 ### Queries / Evidence Paths
-The queries below describe the **types of information that might represent evidence** to support the potential utility of a drug. Note here that the facts/criteria specified in each are not necessary or sufficient for a given solution. Rather, each represents a separate line of reasoning/evidence.  Individually they may add support but not on their own be completely ‘convincing’. But collectively, if more than one is met, they could be convincing enough to support an assertion or  hypothesis to be carried forward for further testing.
+The queries/evidence paths below describe the **types of information that might represent evidence** to support the potential utility of a drug. Note here that the facts/criteria specified in each are not necessary or sufficient for a given solution. Rather, each represents a separate line of reasoning/evidence.  Individually they may add support but not on their own be completely ‘convincing’. But collectively, if more than one is met, they could be convincing enough to support an assertion or  hypothesis to be carried forward for further testing.
  
 1. Drug targets genes associated with the FA disease (direct)
 2. Drug targets genes that interact with (bind, genetic interaction, common pathways) genes associated with FA (direct)
